@@ -51,6 +51,6 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "mock-fs": "5.5.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
